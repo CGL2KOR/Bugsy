@@ -1,0 +1,7 @@
+# Optional extras: each one switches on a feature. Bugsy runs fine without them.
+# Install them one by one, so one that is not available for your Python
+# version (for example onnxruntime on very new Pythons) does not stop the rest.
+onnxruntime>=1.17         # optional speed-up for AI depth (Bugsy has its own engine)
+trimesh>=4.0              # 3D model files (.glb .gltf .obj .ply)
+pywin32>=306              # today's meetings from the Outlook desktop app
+truststore>=0.9           # optional: full Windows certificate trust for company networks (GitLab)

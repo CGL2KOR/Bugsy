@@ -1,0 +1,4 @@
+# Required: Bugsy needs Python 3.9+ and these packages
+PySide6-Essentials>=6.6   # windows with real transparency, menus, settings, tray icon
+Pillow>=10.0              # your own avatar picture
+numpy>=1.24               # 3D avatar rendering

@@ -1,0 +1,14 @@
+depth_anything_v2_vits.npz
+
+Depth Anything V2 - Small (ViT-S), by Lihe Yang, Bingyi Kang, Zilong Huang et al.
+https://github.com/DepthAnything/Depth-Anything-V2
+License: Apache License 2.0 (the Small model). https://www.apache.org/licenses/LICENSE-2.0
+
+ONNX export by fabio-sim: https://github.com/fabio-sim/Depth-Anything-ONNX
+Converted to Bugsy's numpy format (float16 weights + graph steps) with
+tools/convert_depth_model.py; run by bugsy/tinyonnx.py, no onnxruntime needed.
+
+default_avatar/
+
+The default robot: turn-table frames pre-rendered by Bugsy from the 3D model
+pixellabs-glb-3393.glb supplied by the user.

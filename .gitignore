@@ -1,0 +1,27 @@
+# PyInstaller output
+build/
+dist/
+*.spec
+
+# Release files (attach these to a GitHub Release instead)
+*.zip
+*.exe
+*.msi
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local files
+*.log
+.env
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
